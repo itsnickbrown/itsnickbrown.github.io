@@ -4,46 +4,74 @@
 <meta property="og:title" content="Nick Brown | AI enablement, channel, and data"><meta property="og:description" content="Six projects with live demos showing how Nick Brown uses Claude, Python and sales data to run a reseller channel.">
 <meta property="og:image" content="https://itsnickbrown.github.io/assets/og-v2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta property="og:url" content="https://itsnickbrown.github.io/"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=00a6a31c"></head><body><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
+<link rel="stylesheet" href="assets/site.css?v=dec01a"></head><body class="bot-wait"><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
 <div class="links"><a href="index.html#projects">Projects</a><a href="work.html">Work with me</a><a href="index.html#how">How I use AI</a><a href="resume.html">Resume</a><a class="btn primary" style="padding:6px 14px;font-size:14px;color:#fff" href="index.html#contact">Get in touch</a></div></div></nav>
 <main class="wrap">
 <header class="hero"><div class="eyebrow">Nick Brown</div>
 <h1>You have <em>all</em> the data but get lost in the story.</h1>
 <p class="tagline">Let me help simplify the way you analyze and interpret data, so it gets you where you want to go.</p>
-<p>I've worked at large, complex organizations like Johns Hopkins University and at smaller tech companies. The scope was different, but the problem was the same. There was plenty of data, but decisions still felt disconnected from the needs of the business.</p>
-<p><b>What do I bring?</b> I listen, learn about the business, and ask the questions that set the direction. Then I use AI tools to build what's missing, like dashboards, forecasts, and data cleanup. And most importantly, I make sure the skills are in place to turn future work into routines.</p>
-<div class="cta"><a class="btn primary" href="#projects">See the work</a><a class="btn" href="work.html">Work with me</a></div>
-<p class="footnote">All demos on this site run on synthetic data.</p></header>
-<div class="stats"><div class="stat"><b>166%</b><span>of a $450K monthly quota</span></div><div class="stat"><b>+7.4%</b><span>September YoY</span></div>
-<div class="stat"><b>11+</b><span>custom Claude skills</span></div><div class="stat"><b>93%</b><span>overstatement caught in the data</span></div></div>
+<div class="cta"><a class="btn primary" href="#projects">See the work</a><a class="btn" href="work.html">Work with me</a></div></header>
+<div class="hero-chart reveal" id="hc">
+<div class="hc-head"><div><div class="hc-kicker">Daily tracker demo</div><div class="hc-title">Where will the month land?</div>
+<p class="hc-sub" id="hcSub">Each morning the tracker adds yesterday's sales and re-projects the month.</p></div>
+<div class="hc-num"><b id="hcNum">$0K</b><span id="hcRange">projected month-end</span></div></div>
+<div class="hc-fig" id="hcFig"><svg id="hcSvg" role="img" aria-label="Month-end projection chart. Daily sales bars, cumulative sales line, four prior months for comparison, and a projected range that narrows as the month goes on."></svg></div>
+<div class="hc-ctrl"><button type="button" class="hc-play" id="hcPlay" aria-label="Replay the month">&#9654; Replay</button>
+<label class="hc-scrub"><span id="hcDay">Day 1</span><input type="range" id="hcRangeIn" min="3" max="30" value="3" aria-label="Pick a day of the month"></label></div>
+<div class="hc-foot"><div class="hc-legend"><span class="k act"></span>This month<span class="k prj"></span>Projection<span class="k cone"></span>Likely range<span class="k typ"></span>Last 4 months<span class="k bar"></span>Daily sales</div><a class="hc-link" href="demos/tracker.html">Open the tracker &rsaquo;</a></div>
+</div>
+<p class="footnote center">All demos on this site run on synthetic data.</p>
+<div class="stats reveal"><div class="stat"><b data-count="166" data-suf="%">166%</b><span>of a $450K monthly quota</span></div><div class="stat"><b data-count="7.4" data-pre="+" data-suf="%" data-dec="1">+7.4%</b><span>September YoY</span></div>
+<div class="stat"><b data-count="11" data-suf="+">11+</b><span>custom Claude skills</span></div><div class="stat"><b data-count="93" data-suf="%">93%</b><span>overstatement caught in the data</span></div></div>
+<section id="about" class="about-wrap">
+<div class="about reveal"><img class="me" src="assets/nick.jpg" alt="Photo of Nick Brown" width="140" height="140">
+<div class="about-txt"><div><h3>Same problem at every size.</h3><p>I've worked at large, complex organizations like Johns Hopkins University and at smaller tech companies. The scope was different, but the problem was the same. There was plenty of data, but decisions still felt disconnected from the needs of the business.</p></div>
+<div><h3>What do I bring?</h3><p>I listen, learn about the business, and ask the questions that set the direction. Then I use AI tools to build what's missing, like dashboards, forecasts, and data cleanup. And most importantly, I make sure the skills are in place to turn future work into routines.</p></div></div></div>
+<ol class="tl reveal" aria-label="Career path">
+<li><span class="tl-dot"></span><b>Johns Hopkins</b><i>Contracts, compliance and IT</i><em>30+ vendor contracts negotiated</em></li>
+<li><span class="tl-dot"></span><b>Tessco Technologies</b><i>Strategic planner and vendor manager</i><em>$53M supplier portfolio, +$20M a year</em></li>
+<li><span class="tl-dot"></span><b>NetAlly</b><i>Channel Account Manager</i><em>1,600 resellers, 166% of quota</em></li>
+<li class="tl-next"><span class="tl-dot"></span><b>Next</b><i>AI enablement, partner enablement and channel roles</i><em><a href="#contact">Let's talk &rsaquo;</a></em></li>
+</ol></section>
 <section id="projects"><h2>The work.</h2><p class="lead">Six projects. Six unique solutions.</p>
 <p class="lead sub">Each one shows how I found the real problem and used AI to make the right change for the business.</p>
 <div class="toolbar"><div class="segmented" role="tablist" aria-label="Filter projects"><button class="chip on" data-t="">All<span class="n">6</span></button><button class="chip" data-t="AI">AI<span class="n">3</span></button><button class="chip" data-t="Data">Data<span class="n">4</span></button><button class="chip" data-t="Dashboards">Dashboards<span class="n">2</span></button><button class="chip" data-t="Automation">Automation<span class="n">2</span></button><button class="chip" data-t="Consulting">Consulting<span class="n">1</span></button></div><input type="search" id="q" placeholder="Search projects"></div>
-<div class="showing" id="showing" aria-live="polite"></div><div class="grid" id="grid"><div class="card" data-tags="AI|Data|Dashboards" data-search="partner insights page one page that shows who is buying, who is new, who came back, and who went quiet in any month. every row drills down to end users, products, and orders. python dashboard pos data claude ai data dashboards">
-<div class="kicker">Dashboard <span class="badge">Live demo</span></div>
+<div class="showing" id="showing" aria-live="polite"></div><div class="grid" id="grid"><div class="card" data-top="1" data-tags="AI|Data|Dashboards" data-search="partner insights page one page that shows who is buying, who is new, who came back, and who went quiet in any month. every row drills down to end users, products, and orders. python dashboard pos data claude ai data dashboards">
+<img class="thumb" src="assets/previews/partner-insights.webp" alt="Partner Insights demo: KPI cards and partner charts" loading="lazy" width="960" height="600"><div class="kicker">Dashboard <span class="badge">Live demo</span></div>
 <h3><a class="stretch" href="projects/partner-insights.html" style="color:inherit;text-decoration:none">Partner Insights page</a></h3><p>One page that shows who is buying, who is new, who came back, and who went quiet in any month. Every row drills down to end users, products, and orders.</p>
-<div class="links"><a href="projects/partner-insights.html">Case study &rsaquo;</a><a href="demos/partner-insights.html">Live demo &rsaquo;</a></div></div><div class="card" data-tags="Data|Dashboards|Automation" data-search="daily pos tracker and month-end projection a one-click morning update that cleans distributor files, updates the ledger, and redraws the tracker. the projection compares this month&#x27;s pace to how that month usually goes. python forecasting automation dashboard data dashboards automation">
-<div class="kicker">Forecasting <span class="badge">Live demo</span></div>
+<div class="links"><a href="projects/partner-insights.html">Case study &rsaquo;</a><a href="demos/partner-insights.html">Live demo &rsaquo;</a></div></div><div class="card" data-top="1" data-tags="Data|Dashboards|Automation" data-search="daily pos tracker and month-end projection a one-click morning update that cleans distributor files, updates the ledger, and redraws the tracker. the projection compares this month&#x27;s pace to how that month usually goes. python forecasting automation dashboard data dashboards automation">
+<img class="thumb" src="assets/previews/tracker.webp" alt="Daily tracker demo: revenue cards and daily charts" loading="lazy" width="960" height="600"><div class="kicker">Forecasting <span class="badge">Live demo</span></div>
 <h3><a class="stretch" href="projects/daily-tracker.html" style="color:inherit;text-decoration:none">Daily POS tracker and month-end projection</a></h3><p>A one-click morning update that cleans distributor files, updates the ledger, and redraws the tracker. The projection compares this month's pace to how that month usually goes.</p>
-<div class="links"><a href="projects/daily-tracker.html">Case study &rsaquo;</a><a href="demos/tracker.html">Live demo &rsaquo;</a></div></div><div class="card" data-tags="Data" data-search="finding and fixing bad pos data the ledger said one month was up 93%. it wasn&#x27;t. here&#x27;s how i traced double counting, split names, and end users hiding in the reseller list, then fixed them without deleting real revenue. python data quality pos data data">
-<div class="kicker">Data quality <span class="badge">Interactive</span></div>
+<div class="links"><a href="projects/daily-tracker.html">Case study &rsaquo;</a><a href="demos/tracker.html">Live demo &rsaquo;</a></div></div><div class="card" data-top="1" data-tags="Data" data-search="finding and fixing bad pos data the ledger said one month was up 93%. it wasn&#x27;t. here&#x27;s how i traced double counting, split names, and end users hiding in the reseller list, then fixed them without deleting real revenue. python data quality pos data data">
+<img class="thumb" src="assets/previews/ledger-cleanup.webp" alt="Ledger cleanup widget showing a duplicate row struck out" loading="lazy" width="960" height="600"><div class="kicker">Data quality <span class="badge">Interactive</span></div>
 <h3><a class="stretch" href="projects/ledger-cleanup.html" style="color:inherit;text-decoration:none">Finding and fixing bad POS data</a></h3><p>The ledger said one month was up 93%. It wasn't. Here's how I traced double counting, split names, and end users hiding in the reseller list, then fixed them without deleting real revenue.</p>
 <div class="links"><a href="projects/ledger-cleanup.html">Case study &rsaquo;</a></div></div><div class="card" data-tags="Data" data-search="recency segments and honest attribution i replaced revenue bands with recency segments that show who to call next. then i held back a +28.5% result the data didn&#x27;t support yet. analysis strategy pos data data">
-<div class="kicker">Strategy <span class="badge">Interactive</span></div>
+<img class="thumb" src="assets/previews/segmentation.webp" alt="Segment explorer with sliders and a segment bar" loading="lazy" width="960" height="600"><div class="kicker">Strategy <span class="badge">Interactive</span></div>
 <h3><a class="stretch" href="projects/segmentation.html" style="color:inherit;text-decoration:none">Recency segments and honest attribution</a></h3><p>I replaced revenue bands with recency segments that show who to call next. Then I held back a +28.5% result the data didn't support yet.</p>
 <div class="links"><a href="projects/segmentation.html">Case study &rsaquo;</a></div></div><div class="card" data-tags="AI|Automation" data-search="claude skills and ai workflow i built 11+ custom claude skills for recurring work, a context file that loads my accounts and rules into every session, and connectors for live data. claude ai enablement prompting mcp ai automation">
-<div class="kicker">AI workflow <span class="badge">Interactive</span></div>
+<img class="thumb" src="assets/previews/claude-skills.webp" alt="Partner vetting checklist from the skills case study" loading="lazy" width="960" height="600"><div class="kicker">AI workflow <span class="badge">Interactive</span></div>
 <h3><a class="stretch" href="projects/claude-skills.html" style="color:inherit;text-decoration:none">Claude skills and AI workflow</a></h3><p>I built 11+ custom Claude skills for recurring work, a context file that loads my accounts and rules into every session, and connectors for live data.</p>
 <div class="links"><a href="projects/claude-skills.html">Case study &rsaquo;</a></div></div><div class="card" data-tags="Consulting|AI" data-search="salon offer builder a consulting project for a salon color sales rep. the rep walks a new salon through each product line and gets promo order codes, a right-sized starter kit, and order lines ready to paste into the erp. consulting sales tool javascript claude consulting ai">
-<div class="kicker">Consulting <span class="badge">Live demo</span></div>
+<img class="thumb" src="assets/previews/offer-builder.webp" alt="Salon offer builder with product tiles and order summary" loading="lazy" width="960" height="600"><div class="kicker">Consulting <span class="badge">Live demo</span></div>
 <h3><a class="stretch" href="projects/offer-builder.html" style="color:inherit;text-decoration:none">Salon offer builder</a></h3><p>A consulting project for a salon color sales rep. The rep walks a new salon through each product line and gets promo order codes, a right-sized starter kit, and order lines ready to paste into the ERP.</p>
 <div class="links"><a href="projects/offer-builder.html">Case study &rsaquo;</a><a href="demos/offer-builder.html">Live demo &rsaquo;</a></div></div></div><div class="empty" id="none" hidden>No projects match. Try a different word.</div></section>
 <section id="how"><h2>How I use AI.</h2><p class="lead">Practical, checked, and written down so it repeats.</p>
 <p class="lead sub">Most of this work was built while I managed over 1,600 reseller partners at a network diagnostics company that sells through two-tier distribution.</p>
+<div class="dots-card reveal" id="dots"><div class="dots-head"><div><h3>1,600 partners. One dot each.</h3><p>Revenue bands hid who was going quiet. Recency segments show who to call next.</p></div><button type="button" class="hc-play" id="dotsGo">&#8635; Sort again</button></div>
+<div class="dots-fig"><canvas id="dotsCv" role="img" aria-label="1,600 dots, one per partner, sorting into active, slipping, dormant and lapsed groups."></canvas></div>
+<div class="dots-legend" id="dotsLeg"></div><p class="mini-note">Synthetic mix, sorted with the same rules as the segmentation project.</p></div>
 <div class="how"><div><div class="num">01</div><h3>Rules before code</h3><p>I settle the definitions, edge cases, and what "right" looks like first. Then Claude helps build it.</p></div>
 <div><div class="num">02</div><h3>Every number gets checked</h3><p>Nothing reaches leadership until it ties back to the source. That habit caught a month in the sales data reading 93% high.</p></div>
 <div><div class="num">03</div><h3>Repeat work becomes a skill</h3><p>If I do a task twice, it becomes a reusable workflow with the steps and format built in. The next run starts close to done.</p></div>
-<div><div class="num">04</div><h3>Simple tools win</h3><p>Python, CSV files, and single HTML pages. There's no server or license, and anyone on the team can open the output.</p></div></div></section>
+<div><div class="num">04</div><h3>Simple tools win</h3><p>Python, CSV files, and single HTML pages. There's no server or license, and anyone on the team can open the output.</p></div></div><div class="proof">
+<div class="fix-card reveal" id="fix"><h3>The month that read 93% high</h3><p>Distributor files repeat the month so far. Line 3 in one file came back as 3.0 in the next, so the same sale got counted again.</p>
+<div class="fix-rows" id="fixRows"></div>
+<div class="fix-bar"><div class="fix-lab"><span>Ledger total vs. real sales</span><b id="fixPct">+93%</b></div><div class="fix-track"><div class="fix-ok"></div><div class="fix-fill" id="fixFill"></div><div class="fix-real"></div></div></div>
+<button type="button" class="hc-play" id="fixGo">&#8635; Replay the fix</button><p class="mini-note">Demo rows. The bug and the fix are the real ones.</p></div>
+<div class="pipe-card reveal" id="pipe"><h3>Messy file to dashboard</h3><p>Same company, three spellings. An end user hiding in the reseller list. Rules first, then the chart.</p>
+<div class="pipe-tabs" role="tablist"><button type="button" data-i="0" class="on">1 Raw</button><button type="button" data-i="1">2 Cleaned</button><button type="button" data-i="2">3 Chart</button></div>
+<div class="pipe-stage" id="pipeStage"></div><button type="button" class="hc-play" id="pipeGo">&#8635; Replay</button><p class="mini-note">Fictional names.</p></div>
+</div></section>
 <section id="hire"><div class="teaser"><div><div class="eyebrow">Hiring or need help?</div><h2>What would this look like for your team?</h2>
 <p>Pick your team and your biggest headache. You'll get a short plan for how I'd approach it, from the first conversations to the first results.</p></div>
 <a class="btn primary" href="work.html">Work with me &rsaquo;</a></div></section>
@@ -54,9 +82,97 @@
 <script data-goatcounter="https://itsnickbrown.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="assets/resume-index.js?v=b0f16a5a"></script><script src="assets/bot.js?v=8fcae8a6" data-base=""></script><script>
 const q=document.getElementById('q'),grid=document.getElementById('grid'),cards=[...document.querySelectorAll('.card')];let tag='';
-function shuffle(){const a=cards.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}a.forEach(c=>grid.appendChild(c))}
+function mix(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function shuffle(){mix(cards.filter(c=>c.dataset.top)).concat(mix(cards.filter(c=>!c.dataset.top))).forEach(c=>grid.appendChild(c))}
 function f(anim){const s=q.value.toLowerCase().trim();let n=0;cards.forEach(c=>{const ok=(!tag||c.dataset.tags.split('|').includes(tag))&&(!s||s.split(/\s+/).every(w=>c.dataset.search.includes(w)));c.hidden=!ok;n+=ok;if(anim&&ok){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}});
 document.getElementById('none').hidden=n>0;document.getElementById('showing').textContent=(tag||s)?`Showing ${n} ${tag?tag+' ':''}project${n===1?'':'s'}`:''}
 shuffle();f();
 q.oninput=()=>f(false);document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{tag=b.dataset.t;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));shuffle();f(true)});
+
+(function(){const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;const root=document.documentElement;
+if(!calm)root.classList.add('motion');
+const show=()=>document.body.classList.toggle('scrolled',scrollY>window.innerHeight*.6);addEventListener('scroll',show,{passive:true});show();
+function count(el){if(calm||el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.count,dec=+(el.dataset.dec||0),pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now(),d=1200;
+(function step(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=pre+(to*e).toFixed(dec)+suf;if(k<1)requestAnimationFrame(step)})(t0)}
+document.querySelectorAll('section > h2, section > .lead, .toolbar, .card, .how > div, .teaser, .contact').forEach(e=>e.classList.add('reveal'));
+if(!('IntersectionObserver' in window)||calm){document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));return}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;el.classList.add('in');el.querySelectorAll('[data-count]').forEach(count);io.unobserve(el)}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e))})();
+
+(function(){const fig=document.getElementById('hcFig'),svg=document.getElementById('hcSvg');if(!svg)return;
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const N=30,wk=d=>{const w=(d+2)%7;return w===5||w===6};
+function month(total,tilt){const w=[];for(let d=1;d<=N;d++){let v=wk(d)?.18:1;v*=0.55+rnd()*0.9;v*=1+tilt*(d/N);if(d>=N-2)v*=1.6;w.push(v)}const t=w.reduce((a,b)=>a+b,0);return w.map(v=>v/t*total)}
+const prior=[month(498e3,-.35),month(541e3,1.1),month(472e3,.05),month(557e3,.6)];
+const cur=month(526e3,.35);
+const cum=a=>a.reduce((o,v,i)=>(o.push((o[i-1]||0)+v),o),[]);
+const pc=prior.map(cum),cc=cum(cur);
+const share=pc.map(c=>c.map(v=>v/c[N-1]));
+const avg=d=>share.reduce((a,s)=>a+s[d-1],0)/share.length;
+const K=v=>'$'+Math.round(v/1e3)+'K';
+const yMax=640e3,bMax=Math.max(...cur,...prior.flat())*1.15;
+let day=3,timer=null;const num=document.getElementById('hcNum'),rg=document.getElementById('hcRange'),dl=document.getElementById('hcDay'),inp=document.getElementById('hcRangeIn'),sub=document.getElementById('hcSub');
+function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;const L=6,R=W-6,T=8,B=H-6,bh=(B-T)*.22;
+const X=d=>L+(d-1)*(R-L)/(N-1),Y=v=>B-v/yMax*(B-T),Yb=v=>B-v/bMax*bh;
+const line=(arr,n)=>arr.slice(0,n).map((v,i)=>X(i+1).toFixed(1)+','+Y(v).toFixed(1)).join(' ');
+const c=cc[day-1];
+let h='';[100e3,200e3,300e3,400e3,500e3,600e3].forEach(v=>{h+=`<line class="g" x1="${L}" x2="${R}" y1="${Y(v)}" y2="${Y(v)}"/>`});
+h+=`<text class="yl" x="${L}" y="${Y(500e3)-4}">$500K</text>`;
+const bw=Math.max(2,(R-L)/N*.55);
+for(let d=1;d<=day;d++){const v=cur[d-1];h+=`<rect class="bar${d===day?' now':''}" x="${(X(d)-bw/2).toFixed(1)}" y="${Yb(v).toFixed(1)}" width="${bw.toFixed(1)}" height="${(B-Yb(v)).toFixed(1)}" rx="1.5"/>`}
+pc.forEach(c=>{h+=`<polyline class="typ" points="${line(c,N)}"/>`});
+if(day<N){let up=[],dn=[],mid=[];for(let d=day;d<=N;d++){const r=share.map(s=>c*s[d-1]/s[day-1]);up.push(X(d).toFixed(1)+','+Y(Math.max(...r)).toFixed(1));dn.push(X(d).toFixed(1)+','+Y(Math.min(...r)).toFixed(1));mid.push(X(d).toFixed(1)+','+Y(c*avg(d)/avg(day)).toFixed(1))}
+h+=`<polygon class="cone" points="${up.join(' ')} ${dn.reverse().join(' ')}"/><polyline class="prj" points="${mid.join(' ')}"/>`}
+h+=`<polyline class="act" points="${line(cc,day)}"/><line class="today" x1="${X(day)}" x2="${X(day)}" y1="${T}" y2="${B}"/><circle class="dot" cx="${X(day)}" cy="${Y(c)}" r="4.5"/>`;
+svg.innerHTML=h;
+const ends=share.map(s=>c/s[day-1]),eLo=Math.min(...ends),eHi=Math.max(...ends),proj=c/avg(day);
+num.textContent=day===N?K(c):K(proj);
+rg.textContent=day===N?'month closed':'likely '+K(eLo)+' to '+K(eHi);
+dl.textContent='Day '+day+' of '+N;
+const p10=cc[9]/avg(10);sub.textContent=day===N?'Closed at '+K(c)+'. On day 10 the tracker called '+K(p10)+'. Drag back to see it.':K(c)+' booked so far. The range narrows as the month fills in.';
+inp.value=day}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+function play(from){clearInterval(timer);day=from;draw();timer=setInterval(()=>{if(day>=N){clearInterval(timer);return}day++;draw()},260)}
+inp.oninput=()=>{clearInterval(timer);day=+inp.value;draw()};
+document.getElementById('hcPlay').onclick=()=>play(3);
+if(calm){day=18;draw()}else{const io2=new IntersectionObserver(e=>{if(e[0].isIntersecting){play(3);io2.disconnect()}},{threshold:.4});io2.observe(fig)}
+})();
+
+(function(){const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* dots */
+const cv=document.getElementById('dotsCv');if(cv){const ctx=cv.getContext('2d');
+const SEG=[['Active','#0071e3',525,'bought in the last 90 days'],['Slipping','#f5a623',490,'4 to 12 months quiet'],['Dormant','#8e9bb0',258,'13 to 24 months quiet'],['Lapsed','#d1d1d6',327,'25+ months quiet']];
+const N=1600,seg=[];SEG.forEach((g,k)=>{for(let i=0;i<g[2];i++)seg.push(k)});
+document.getElementById('dotsLeg').innerHTML=SEG.map(g=>`<span><i style="background:${g[1]}"></i><b>${g[0]}</b> ${g[2]} <em>${g[3]}</em></span>`).join('');
+let from=[],t0=0,raf=0,done=false;
+function shuffle(){from=[...Array(N).keys()];for(let i=N-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[from[i],from[j]]=[from[j],from[i]]}}
+shuffle();
+function lay(){const W=cv.clientWidth,cols=W<520?40:80,rows=N/cols,gap=W/cols,H=rows*gap;return{W,H,cols,gap}}
+function draw(k){const {W,H,cols,gap}=lay(),dpr=devicePixelRatio||1;if(cv.width!==Math.round(W*dpr)){cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px'}
+ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);const r=gap*.36,e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+for(let i=0;i<N;i++){const a=from[i],fx=(a%cols+.5)*gap,fy=(Math.floor(a/cols)+.5)*gap,tx=(i%cols+.5)*gap,ty=(Math.floor(i/cols)+.5)*gap;
+const x=fx+(tx-fx)*e,y=fy+(ty-fy)*e;ctx.fillStyle=k<.15?'#c7c7cc':SEG[seg[i]][1];ctx.globalAlpha=k<.15?1:Math.min(1,.35+e);ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}ctx.globalAlpha=1}
+function run(){cancelAnimationFrame(raf);if(calm){draw(1);return}t0=performance.now();(function f(t){const k=Math.min(1,(t-t0-500)/1800);draw(Math.max(0,k));if(k<1)raf=requestAnimationFrame(f)})(t0)}
+draw(0);new ResizeObserver(()=>draw(done?1:0)).observe(cv);
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){run();done=true;o.disconnect()}},{threshold:.35}).observe(cv);
+document.getElementById('dotsGo').onclick=()=>{shuffle();run()}}
+/* 93% fix */
+const rows=[['day_0914','LT-100','3',0],['day_0914','SUP-1YS','4',0],['day_0915','LT-100','3.0',1],['day_0915','SUP-1YS','4.0',1],['day_0915','WA-PRO-KIT','1',0],['day_0916','WA-PRO-KIT','1.0',1],['day_0916','LT-100','3.0',1],['day_0916','NA-300','1',0]];
+const fr=document.getElementById('fixRows');if(fr){fr.innerHTML=rows.map(r=>`<div class="fr${r[3]?' dup':''}"><span>${r[0]}.xlsx</span><span>${r[1]}</span><span>line ${r[2]}</span></div>`).join('');
+const pct=document.getElementById('fixPct'),fill=document.getElementById('fixFill'),dups=[...fr.querySelectorAll('.dup')];let tm=[];
+function set(n){const v=Math.round(93*(1-n/dups.length));pct.textContent=v?'+'+v+'%':'Ties to source';pct.classList.toggle('ok',!v);fill.style.width=v/193*100+'%'}
+function go(){tm.forEach(clearTimeout);tm=[];dups.forEach(d=>d.classList.remove('x'));set(0);if(calm){dups.forEach(d=>d.classList.add('x'));set(dups.length);return}
+dups.forEach((d,i)=>tm.push(setTimeout(()=>{d.classList.add('x');set(i+1)},900+i*650)))}
+set(0);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect()}},{threshold:.5}).observe(fr);document.getElementById('fixGo').onclick=go}
+/* pipeline */
+const st=document.getElementById('pipeStage');if(st){const tabs=[...document.querySelectorAll('.pipe-tabs button')];
+const V=[`<div class="pr"><span>ACME NETWORKS INC (GOVT ONLY)</span><b>$8,400</b></div><div class="pr"><span>Acme Networks</span><b>$5,120</b></div><div class="pr"><span>acme networks inc.</span><b>$2,950</b></div><div class="pr"><span>Brightline Data dba Brightline IT</span><b>$6,300</b></div><div class="pr"><span>Brightline Data</span><b>$3,880</b></div><div class="pr warn"><span>Hilltop Regional Hospital</span><b>$4,700</b></div>`,
+`<div class="pr ok"><span>Acme Networks <em>3 names merged</em></span><b>$16,470</b></div><div class="pr ok"><span>Brightline Data <em>2 names merged</em></span><b>$10,180</b></div><div class="pr moved"><span>Hilltop Regional Hospital <em>moved to end users</em></span><b>&mdash;</b></div>`,
+`<div class="pc"><span>Acme Networks</span><div class="pb"><i style="--w:100%"></i></div><b>$16.5K</b></div><div class="pc"><span>Brightline Data</span><div class="pb"><i style="--w:62%"></i></div><b>$10.2K</b></div><p class="pc-note">2 real partners, not 6. Every dollar still counted.</p>`];
+let cur=0,auto=null;function show(i){cur=i;tabs.forEach((t,k)=>t.classList.toggle('on',k===i));st.innerHTML=V[i];st.classList.remove('in');void st.offsetWidth;st.classList.add('in')}
+function start(){if(calm)return;clearInterval(auto);auto=setInterval(()=>show((cur+1)%3),3200)}
+tabs.forEach(t=>t.onclick=()=>{clearInterval(auto);show(+t.dataset.i)});show(0);document.getElementById('pipeGo').onclick=()=>{show(0);start()};
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){start();o.disconnect()}},{threshold:.5}).observe(st)}
+})();
 </script></body></html>
