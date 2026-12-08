@@ -474,3 +474,7 @@ html.motion .tl.tl3.in:after{transform:scaleX(1)}
 .odo-sym{display:inline-block}
 .odo-sym{opacity:0;transform:translateY(.3em);transition:opacity .5s ease .9s,transform .5s ease .9s}
 .odo-on .odo-sym{opacity:1;transform:none}
+
+/* blur-in projection number */
+.hc-num.blurin b{filter:blur(12px);opacity:.25;transform:scale(.96);transition:filter 1.4s cubic-bezier(.16,1,.3,1),opacity 1.4s ease,transform 1.4s cubic-bezier(.16,1,.3,1)}
+.hc-num.blurin.sharp b{filter:none;opacity:1;transform:none}
