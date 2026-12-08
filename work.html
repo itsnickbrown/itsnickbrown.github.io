@@ -4,7 +4,7 @@
 <meta property="og:title" content="Work with me | Nick Brown"><meta property="og:description" content="What Nick Brown would bring to your team, how he&#x27;d learn your business, and a plan you can shape to your needs.">
 <meta property="og:image" content="https://itsnickbrown.github.io/assets/og-v2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta property="og:url" content="https://itsnickbrown.github.io/"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=wk90b2"></head><body><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
+<link rel="stylesheet" href="assets/site.css?v=d90c1"></head><body><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
 <div class="links"><a href="index.html#projects">Projects</a><a href="work.html">Work with me</a><a href="index.html#how">How I use AI</a><a href="resume.html">Resume</a><a class="btn primary" style="padding:6px 14px;font-size:14px;color:#fff" href="index.html#contact">Get in touch</a></div></div></nav>
 <main class="wrap">
 <header class="hero"><div class="eyebrow">Work with me</div>
@@ -22,11 +22,11 @@
 </div></section>
 
 <section id="ninety"><h2>The first 90 days.</h2><p class="lead">Same plan either way. A project just runs it in weeks.</p>
-<ol class="tl tl3" aria-label="The first 90 days">
-<li><span class="tl-dot"></span><span class="tl-when">Days 1 to 30</span><h3>Find the real problem</h3><p>I meet the people doing the work and collect the spreadsheets they actually use, including the unofficial ones. Then I list the recurring tasks and find where two numbers that should match don't.</p><p class="due"><b>By day 30:</b> a one-page memo on what's broken and what to fix first.</p><p class="seeit">Like this: <a href="projects/ledger-cleanup.html">Finding and fixing bad POS data</a></p></li>
-<li><span class="tl-dot"></span><span class="tl-when">Days 31 to 60</span><h3>Fix two things</h3><p>One fix saves time. The other fixes trust in the numbers. I build both with the people who'll use them, in tools they already have. Each one gets written down so it can be repeated.</p><p class="due"><b>By day 60:</b> both fixes in weekly use, plus a dashboard leadership checks every week.</p><p class="seeit">Like this: <a href="projects/daily-tracker.html">Daily POS tracker</a></p></li>
-<li><span class="tl-dot"></span><span class="tl-when">Days 61 to 90</span><h3>Make it stick</h3><p>I train the wider team and measure hours saved and error rates against where we started.</p><p class="due"><b>By day 90:</b> written playbooks and before-and-after numbers. Then we pick the next problem.</p><p class="seeit">Like this: <a href="projects/claude-skills.html">Claude skills and AI workflow</a></p></li>
-</ol></section>
+<div class="d90" id="d90" aria-label="The first 90 days">
+<div class="d90-count" aria-hidden="true">Day <b id="d90n">1</b></div>
+<div class="d90-track"><div class="d90-fill" id="d90fill"></div><div class="d90-mark" id="d90mark"></div><button class="d90-stop on" type="button" data-i="0" style="left:0%"><span class="d90-dot"></span><span class="d90-lab">Days 1 to 30</span></button><button class="d90-stop" type="button" data-i="1" style="left:33.333%"><span class="d90-dot"></span><span class="d90-lab">Days 31 to 60</span></button><button class="d90-stop" type="button" data-i="2" style="left:66.667%"><span class="d90-dot"></span><span class="d90-lab">Days 61 to 90</span></button></div>
+<div class="d90-panels"><article class="d90-p on" data-i="0"><div class="tl-when">Days 1 to 30</div><h3>Find the real problem</h3><p>I meet the people doing the work and collect the spreadsheets they actually use, including the unofficial ones. Then I list the recurring tasks and find where two numbers that should match don't.</p><p class="due"><b>By day 30:</b> a one-page memo on what's broken and what to fix first.</p><p class="seeit">Like this: <a href="projects/ledger-cleanup.html">Finding and fixing bad POS data</a></p></article><article class="d90-p" data-i="1"><div class="tl-when">Days 31 to 60</div><h3>Fix two things</h3><p>One fix saves time. The other fixes trust in the numbers. I build both with the people who'll use them, in tools they already have. Each one gets written down so it can be repeated.</p><p class="due"><b>By day 60:</b> both fixes in weekly use, plus a dashboard leadership checks every week.</p><p class="seeit">Like this: <a href="projects/daily-tracker.html">Daily POS tracker</a></p></article><article class="d90-p" data-i="2"><div class="tl-when">Days 61 to 90</div><h3>Make it stick</h3><p>I train the wider team and measure hours saved and error rates against where we started.</p><p class="due"><b>By day 90:</b> written playbooks and before-and-after numbers. Then we pick the next problem.</p><p class="seeit">Like this: <a href="projects/claude-skills.html">Claude skills and AI workflow</a></p></article></div>
+</div></section>
 
 <section id="shape"><h2>Shape this for your team.</h2><p class="lead">Pick your team and your biggest headache. You'll get a short plan you can copy or send straight to me.</p>
 <div class="shaper">
@@ -145,5 +145,15 @@ $('#sendOpen').onclick = () => { $('#who').hidden = false; $('#wName').focus(); 
 $('#whoCancel').onclick = () => { $('#who').hidden = true; };
 $('#copy').onclick = async () => { try { await navigator.clipboard.writeText(window.__planText); $('#copy').textContent = 'Copied'; } catch (e) { $('#copy').textContent = 'Select and copy the plan above'; } setTimeout(() => $('#copy').textContent = 'Copy this plan', 2000); };
 plan();
-</script><script>(function(){const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!calm)document.documentElement.classList.add('motion');document.querySelectorAll('section > h2, section > .lead, .bring > div, .tl, .shaper, .contact').forEach(e=>e.classList.add('reveal'));if(!('IntersectionObserver' in window)||calm){document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))})();</script>
+</script><script>(function(){const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!calm)document.documentElement.classList.add('motion');document.querySelectorAll('section > h2, section > .lead, .bring > div, .d90, .shaper, .contact').forEach(e=>e.classList.add('reveal'));if(!('IntersectionObserver' in window)||calm){document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))})();</script>
+<script>(function(){const box=document.getElementById('d90');if(!box)return;const n=document.getElementById('d90n'),fill=document.getElementById('d90fill'),mark=document.getElementById('d90mark'),stops=[...box.querySelectorAll('.d90-stop')],ps=[...box.querySelectorAll('.d90-p')];let day=1,raf=0,auto=true;
+function phase(d){return d<=30?0:d<=60?1:2}
+function set(d){day=d;const k=(d-1)/89*100;n.textContent=Math.round(d);fill.style.width=k+'%';mark.style.left=k+'%';const i=phase(Math.round(d));stops.forEach((s,j)=>s.classList.toggle('on',j<=i));ps.forEach((p,j)=>p.classList.toggle('on',j===i))}
+function tween(to,ms,done){cancelAnimationFrame(raf);const from=day,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/ms),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;set(from+(to-from)*e);if(k<1)raf=requestAnimationFrame(f);else if(done)done()})(t0)}
+const legs=[[30,2200],[60,2200],[90,2200]];
+function play(i){if(!auto||i>=legs.length)return;setTimeout(()=>{if(!auto)return;tween(legs[i][0],legs[i][1],()=>play(i+1))},i?2600:400)}
+stops.forEach((s,i)=>s.onclick=()=>{auto=false;tween([1,31,61][i],700)});
+set(1);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();play(0)}},{threshold:.5});io.observe(box)})();</script>
 </body></html>
