@@ -4,7 +4,7 @@
 <meta property="og:title" content="Nick Brown | AI enablement, channel, and data"><meta property="og:description" content="Six projects with live demos showing how Nick Brown uses Claude, Python and sales data to run a reseller channel.">
 <meta property="og:image" content="https://itsnickbrown.github.io/assets/og-v2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta property="og:url" content="https://itsnickbrown.github.io/"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=odo1"></head><body class="bot-wait"><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
+<link rel="stylesheet" href="assets/site.css?v=odo2"></head><body class="bot-wait"><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
 <div class="links"><a href="index.html#projects">Projects</a><a href="work.html">Work with me</a><a href="index.html#how">How I use AI</a><a href="resume.html">Resume</a><a class="btn primary" style="padding:6px 14px;font-size:14px;color:#fff" href="index.html#contact">Get in touch</a></div></div></nav>
 <main class="wrap">
 <header class="hero"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><div class="eyebrow typed-line" aria-label="Nick Brown builds, analyzes, simplifies, teaches, and ships."><span aria-hidden="true">Nick Brown <span class="tw"><span class="typed" data-words="builds,analyzes,simplifies,teaches,ships">builds</span><span class="caret"></span></span></span></div>
@@ -161,7 +161,8 @@ document.getElementById('dotsGo').onclick=()=>{shuffle();run()}}
 const rows=[['day_0914','LT-100','3',0],['day_0914','SUP-1YS','4',0],['day_0915','LT-100','3.0',1],['day_0915','SUP-1YS','4.0',1],['day_0915','WA-PRO-KIT','1',0],['day_0916','WA-PRO-KIT','1.0',1],['day_0916','LT-100','3.0',1],['day_0916','NA-300','1',0]];
 const fr=document.getElementById('fixRows');if(fr){fr.innerHTML=rows.map(r=>`<div class="fr${r[3]?' dup':''}"><span>${r[0]}.xlsx</span><span>${r[1]}</span><span>line ${r[2]}</span></div>`).join('');
 const pct=document.getElementById('fixPct'),fill=document.getElementById('fixFill'),dups=[...fr.querySelectorAll('.dup')];let tm=[];
-function set(n){const v=Math.round(93*(1-n/dups.length));pct.textContent=v?'+'+v+'%':'Ties to source';pct.classList.toggle('ok',!v);fill.style.width=v/193*100+'%'}
+let sc=0;function scr(t){clearInterval(sc);if(calm||!/\d/.test(t)){pct.textContent=t;return}let k=0;sc=setInterval(()=>{if(++k>7){clearInterval(sc);pct.textContent=t;return}pct.textContent=t.replace(/\d/g,()=>Math.floor(Math.random()*10))},45)}
+function set(n){const v=Math.round(93*(1-n/dups.length));scr(v?'+'+v+'%':'Ties to source');pct.classList.toggle('ok',!v);fill.style.width=v/193*100+'%'}
 function go(){tm.forEach(clearTimeout);tm=[];dups.forEach(d=>d.classList.remove('x'));set(0);if(calm){dups.forEach(d=>d.classList.add('x'));set(dups.length);return}
 dups.forEach((d,i)=>tm.push(setTimeout(()=>{d.classList.add('x');set(i+1)},900+i*650)))}
 set(0);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){go();o.disconnect()}},{threshold:.5}).observe(fr);document.getElementById('fixGo').onclick=go}
@@ -191,4 +192,5 @@ if(!del){n++;el.textContent=word.slice(0,n);wait=n>=word.length?(del=true,1800):
 else{n--;el.textContent=word.slice(0,n);if(n<=0){del=false;w=(w+1)%words.length;wait=400}else wait=45}
 setTimeout(tick,wait)}
 del=true;setTimeout(tick,2200)})();</script>
+<script>(function(){const b=document.querySelector('.hc-num');if(!b||!document.documentElement.classList.contains('motion')||!('IntersectionObserver' in window)){b&&b.classList.add('sharp');return}b.classList.add('blurin');new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();setTimeout(()=>b.classList.add('sharp'),150)}},{threshold:.6}).observe(b)})();</script>
 </body></html>
