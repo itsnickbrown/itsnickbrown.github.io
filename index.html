@@ -187,7 +187,6 @@ f.textContent=CH[Math.floor(Math.random()*CH.length)];f.classList.remove('flip')
 const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(run,250)}},{threshold:.4});io.observe(box)})();
 </script>
 <script>(function(){const el=document.querySelector('.typed');if(!el)return;const words=el.dataset.words.split(',');
-const longest=words.reduce((a,b)=>b.length>a.length?b:a);el.parentNode.style.minWidth=(longest.length+.5)+'ch';
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 let w=0,n=words[0].length,del=false;
 function tick(){const word=words[w];let wait;
