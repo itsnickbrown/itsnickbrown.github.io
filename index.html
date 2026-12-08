@@ -4,7 +4,7 @@
 <meta property="og:title" content="Nick Brown | AI enablement, channel, and data"><meta property="og:description" content="Six projects with live demos showing how Nick Brown uses Claude, Python and sales data to run a reseller channel.">
 <meta property="og:image" content="https://itsnickbrown.github.io/assets/og-v2.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <meta property="og:url" content="https://itsnickbrown.github.io/"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/site.css?v=dec08a"></head><body class="bot-wait"><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
+<link rel="stylesheet" href="assets/site.css?v=odo1"></head><body class="bot-wait"><nav class="nav"><div class="in"><a class="brand" href="index.html" style="text-decoration:none">Nick Brown</a>
 <div class="links"><a href="index.html#projects">Projects</a><a href="work.html">Work with me</a><a href="index.html#how">How I use AI</a><a href="resume.html">Resume</a><a class="btn primary" style="padding:6px 14px;font-size:14px;color:#fff" href="index.html#contact">Get in touch</a></div></div></nav>
 <main class="wrap">
 <header class="hero"><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><div class="eyebrow typed-line" aria-label="Nick Brown builds, analyzes, simplifies, teaches, and ships."><span aria-hidden="true">Nick Brown <span class="tw"><span class="typed" data-words="builds,analyzes,simplifies,teaches,ships">builds</span><span class="caret"></span></span></span></div>
@@ -177,14 +177,11 @@ new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){start();o.disconnect()}
 })();
 
 (function(){const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;const box=document.querySelector('.stats');if(!box)return;
-const CH='0123456789+%.';const cells=[];
-box.querySelectorAll('.stat b').forEach(b=>{const txt=b.textContent.trim();b.removeAttribute('data-count');b.setAttribute('aria-label',txt);b.classList.add('flaps');
-b.innerHTML=[...txt].map(c=>`<i class="flap${c==='%'?' wide':''}" aria-hidden="true" data-c="${c}">${calm?c:' '}</i>`).join('');b.querySelectorAll('.flap').forEach(f=>cells.push(f))});
-if(calm)return;
-function run(){cells.forEach((f,i)=>{const end=f.dataset.c;let n=0;const stop=10+i%6*3+Math.floor(i/4)*2;
-const t=setInterval(()=>{n++;if(n>=stop){f.textContent=end;f.classList.remove('flip');void f.offsetWidth;f.classList.add('flip');clearInterval(t);return}
-f.textContent=CH[Math.floor(Math.random()*CH.length)];f.classList.remove('flip');void f.offsetWidth;f.classList.add('flip')},70)})}
-const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(run,250)}},{threshold:.4});io.observe(box)})();
+const cols=[];box.querySelectorAll('.stat b').forEach(b=>{const txt=b.textContent.trim();b.removeAttribute('data-count');b.setAttribute('aria-label',txt);b.classList.add('odo');
+b.innerHTML=[...txt].map(c=>/\d/.test(c)?`<i class="odo-col" aria-hidden="true"><i class="odo-strip" data-d="${c}">${'01234567890123456789'.split('').map(x=>`<i>${x}</i>`).join('')}</i></i>`:`<i class="odo-sym" aria-hidden="true">${c}</i>`).join('');b.querySelectorAll('.odo-strip').forEach(s=>cols.push(s))});
+function land(){cols.forEach((s,i)=>{s.style.transitionDelay=(i*.07)+'s';s.style.transform=`translateY(${-(10+ +s.dataset.d)*1.15}em)`});box.classList.add('odo-on')}
+if(calm){cols.forEach(s=>{s.style.transition='none'});land();return}
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();setTimeout(land,200)}},{threshold:.4});io.observe(box)})();
 </script>
 <script>(function(){const el=document.querySelector('.typed');if(!el)return;const words=el.dataset.words.split(',');
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
