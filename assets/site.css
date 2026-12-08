@@ -198,6 +198,8 @@ p code,li code,.out code{background:#f5f5f7;padding:1px 6px;border-radius:5px;fo
 .teaser p{color:var(--muted);font-size:18px;max-width:34em}
 /* work page */
 .how.three{grid-template-columns:repeat(3,1fr)}
+.how .due{color:var(--ink);font-size:16px;margin-top:14px}
+.how .seeit{font-size:15px;margin-top:8px}
 .steps{display:flex;flex-direction:column;gap:14px;max-width:820px;margin:0 auto}
 .step{display:flex;gap:20px;align-items:flex-start;background:var(--card);border-radius:18px;padding:24px 28px;box-shadow:var(--shadow)}
 .step>span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
