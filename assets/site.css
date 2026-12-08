@@ -453,3 +453,26 @@ html.motion .tl.tl3.in:after{transform:scaleX(1)}
 @media(max-width:860px){.bring{grid-template-columns:1fr;gap:24px}.tl.tl3{grid-template-columns:1fr;gap:30px}html.motion .tl.tl3.in:after{transform:scaleY(1)}}
 .tl3 b{font-size:inherit;letter-spacing:inherit}
 #bring{padding-top:40px}
+
+/* work page: day counter timeline */
+.d90{max-width:880px;margin:40px auto 0}
+.d90-count{text-align:center;font-size:17px;font-weight:600;color:var(--muted);letter-spacing:.02em;text-transform:uppercase}
+.d90-count b{display:block;font-size:84px;line-height:1;font-weight:700;letter-spacing:-.04em;color:var(--ink);text-transform:none;font-variant-numeric:tabular-nums}
+.d90-track{position:relative;height:4px;border-radius:2px;background:var(--line);margin:30px 8px 64px}
+.d90-fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:2px;background:var(--accent)}
+.d90-mark{position:absolute;top:50%;left:0;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px rgba(0,113,227,.18);z-index:2}
+.d90-stop{position:absolute;top:50%;transform:translate(-8px,-8px);background:none;border:0;padding:0;cursor:pointer;font:inherit;text-align:left}
+.d90-dot{display:block;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--line);transition:border-color .3s}
+.d90-stop.on .d90-dot{border-color:var(--accent)}
+.d90-lab{position:absolute;top:26px;left:0;white-space:nowrap;font-size:14px;font-weight:600;color:var(--soft);transition:color .3s}
+.d90-stop.on .d90-lab{color:var(--accent-ink)}
+.d90-stop:hover .d90-lab{text-decoration:underline}
+.d90-panels{display:grid}
+.d90-p{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .45s ease,transform .45s ease,visibility 0s .45s;max-width:640px;margin:0 auto;text-align:center}
+.d90-p.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s ease,transform .45s ease}
+.d90-p .tl-when{font-size:15px;font-weight:600;color:var(--accent-ink)}
+.d90-p h3{font-size:30px;font-weight:700;letter-spacing:-.025em;margin:4px 0 10px}
+.d90-p p{color:var(--muted);font-size:18px}
+.d90-p .due{color:var(--ink);margin-top:14px}
+.d90-p .seeit{font-size:15px;margin-top:8px}
+@media(max-width:860px){.d90-count b{font-size:64px}.d90-lab{font-size:12px}.d90-p h3{font-size:24px}.d90-p p{font-size:16px}.d90-track{margin:26px 14px 56px}}
