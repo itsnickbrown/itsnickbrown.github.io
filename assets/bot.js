@@ -10,15 +10,15 @@
       `Nick starts by learning the business: one-on-ones with the people doing the work, mapping recurring tasks, and tracing numbers people argue about. Then he ships two quick wins, builds with the team, trains them, and measures the result. The ${L('work.html', 'Work with me page')} has his 90-day plan and a tool that shapes a plan for your team.`},
 
     {k: 'work working job current employer company now latest most recent role title netally channel account manager', a: () =>
-      `Nick was most recently a Channel Account Manager at NetAlly, a network diagnostics company that sells through two-tier distribution. He managed national distributors (Anixter/WESCO, Ingram Micro, TD SYNNEX) and over 1,600 smaller resellers, and finished at 166% of a $450K monthly quota. He's now looking for his next role. Full details are on his ${L('resume.html', 'resume')}.`},
+      `Nick was most recently a Channel Account Manager at NetAlly, a network diagnostics company that sells through two-tier distribution. He covered Anixter/WESCO, two other national distributors and over 1,600 smaller resellers, and finished at 166% of a $5.4M annual bookings quota. He's now looking for his next role. Full details are on his ${L('resume.html', 'resume')}.`},
     {k: 'previous past history career before jobs worked employers companies timeline where', a: () =>
-      `Nick was most recently a Channel Account Manager at NetAlly, managing distributors and over 1,600 resellers. Before that, he was a strategic planner and vendor manager at Tessco Technologies, a distributor of wireless and network infrastructure products. He ran a $53M supplier portfolio and grew it by $20M a year. He started his career at Johns Hopkins University and Johns Hopkins Hospital in contracts, compliance, and IT. See his ${L('resume.html', 'resume')}.`},
+      `Nick was most recently a Channel Account Manager at NetAlly, managing distributors and over 1,600 resellers. Before that, he was a strategic planner and vendor manager at Tessco Technologies, a distributor of wireless and network infrastructure products. He grew a supplier portfolio from $33M to $53M in 12 months. He started his career at Johns Hopkins University and Johns Hopkins Hospital in contracts, compliance, and IT. Since 2026 he has also done independent consulting. See his ${L('resume.html', 'resume')}.`},
     {k: 'college university school degree education study studied graduate major umd maryland bachelor', a: () =>
-      `Nick has a bachelor's degree in Environmental Science from University of Maryland University College.`},
+      `Nick has a bachelor's degree in Environmental Science from University of Maryland Global Campus (formerly UMUC).`},
     {k: 'live lives living located location based city state timonium area hometown', a: () =>
       `Nick is based in Timonium, Maryland, near Baltimore.`},
     {k: 'tools software salesforce dynamics sap crm competencies strengths good at', a: () =>
-      `On his resume: Salesforce, Dynamics, SAP, and AI workflow automation with Claude. His core strengths are two-tier channel strategy, distributor management, partner recruitment, enablement, partner programs (deal registration, SPIFFs, MDF), POS analysis, forecasting, and product launches.`},
+      `On his resume: Salesforce, Dynamics (CRM), Outreach, Power BI, Tableau, Excel, PowerPoint, SAP and Claude. His core strengths are distributor management, reseller and MSP partners, partner recruitment and tiering, partner programs (deal registration, SPIFFs, MDF, rebates), partner enablement, POS analysis and product launches.`},
     {k: 'who nick about background summary yourself intro introduce', a: () =>
       `Nick Brown is a channel manager whose career runs through IT, compliance, contracts, distribution, and channel sales. He most recently managed over 1,600 reseller partners at a network diagnostics company that sells through two-tier distribution. Before that he was a vendor manager and strategic planner at a distributor, so he has worked both sides of the vendor and distributor relationship. This site shows the AI and data work he built in that role.`},
     {k: 'ai claude how use llm tools approach workflow pair program prompt', a: () =>
@@ -36,13 +36,13 @@
     {k: 'attribution impact measure causation selection effect touched untouched baseline proof', a: () =>
       `Partners he touched were up 28.5% on trailing 12 while untouched partners were down 11.1%. He did not claim that as impact. Outreach had just started, so the gap was a selection effect: it proved the targeting picked the right partners. He froze a baseline to rerun once the window was fair. ${L('projects/segmentation.html', 'More on this')}.`},
     {k: 'results numbers revenue quota growth performance achievement win', a: () =>
-      `Nick finished at 166% of a $450K monthly quota ($5.4M a year). September was up 7.4% year over year across 90 buying partners. He also ran outreach to about 25 overlap partners, a six-issue partner newsletter, and vetted about a dozen partner applications. Exact revenue figures are left off this site on purpose.`},
+      `Nick finished at 166% of a $5.4M annual bookings quota, all sold through partners. He got a national distributor back to its pre-decline sales level within a quarter, grew a Cisco-focused reseller 66% in a year, and opened GHA Technologies as a new route that brought in just under $125K in 1.5 quarters. At Tessco he grew a supplier portfolio from $33M to $53M in 12 months.`},
     {k: 'skills claude custom list pos analysis vetting escalation email account planning weekly report', a: () =>
       `Custom skills include pos-analysis, partner-vetting, account-planning, weekly-activity-report, escalation-email, contact-finder, cold-email, copy-editing, and sales-enablement, plus a branded slide skill for QBR decks. Each one encodes how he actually does the task, so the output starts close to done. ${L('projects/claude-skills.html', 'See the skills')}.`},
     {k: 'vetting partner application approve decline hold inbound reseller qualify', a: () =>
       `His partner vetting rule: never approve on self-reported answers. Verify distributor activity first, ask open questions, flag competing lines and coverage gaps, and then recommend approve, hold or decline in one line. ${L('projects/claude-skills.html#vetting', 'Try the vetting demo')}.`},
     {k: 'offer builder salon color sales tool configurator order erp sap side project consulting consult freelance', a: () =>
-      `The Offer Builder is consulting work for a salon color sales rep. The rep walks a new salon through each product line, and the tool maps their picks to promo order codes, sizes one shared starter kit by total units, and produces copy-paste lines for ERP entry. ${L('projects/offer-builder.html', 'Read it')} or ${L('demos/offer-builder.html', 'try it')}.`},
+      `The Offer Builder is consulting work for a global hair care company's salon color business. Its reps walk a new salon through each product line, and the tool maps their picks to promo order codes, sizes one shared starter kit by total units, and produces copy-paste lines for ERP entry. ${L('projects/offer-builder.html', 'Read it')} or ${L('demos/offer-builder.html', 'try it')}.`},
     {k: 'real data confidential fake synthetic masked privacy names numbers', a: () =>
       `Everything in the demos is synthetic. Partner names, end users, invoices, and dollars were generated to match the shape of the real ledger, then run through the same code. The ${L('code/make_synthetic_ledger.py', 'generator script')} is public.`},
     {k: 'this site bot chatbot how built work you are', a: () =>
@@ -62,11 +62,11 @@
     {k: 'manage management lead leader leadership people direct reports supervise team led', a: () =>
       `Nick's roles have been individual contributor roles with a lot of leading across teams. He trained a national distributor's full sales team, ran supplier and distributor QBRs, escalated to a partner's VP and CRO, and built the call lists a BDR worked from for 336 partners.`},
     {k: 'biggest accomplishment proud best achievement highlight', a: () =>
-      `Two stand out. At NetAlly he finished at 166% of a $450K monthly quota. At Tessco he grew a $53M supplier portfolio by $20M a year. On the data side, he caught a month in the sales ledger reading 93% high before it reached leadership.`},
+      `Two stand out. At NetAlly he finished at 166% of a $5.4M annual bookings quota. At Tessco he grew a supplier portfolio from $33M to $53M in 12 months. On the data side, he caught a month in the sales ledger reading 93% high before it reached leadership.`},
     {k: 'train training trained teach teaching taught enablement workshop', a: () =>
       `Training runs through his whole career. At Johns Hopkins he trained people on technology. At NetAlly he trained a national distributor's full sales team for a utilities and rail push and ran partner enablement for two product launches. He also builds AI workflows written down so a whole team can use them.`},
     {k: 'distributor distributors distribution two tier anixter wesco ingram synnex', a: () =>
-      `Nick has worked both sides of distribution. At Tessco, a distributor, he managed a $53M supplier portfolio. At NetAlly, a vendor, he managed national distributors (Anixter/WESCO, Ingram Micro, TD SYNNEX), ran their QBRs, and used their POS data to find growth and problems early.`},
+      `Nick has worked both sides of distribution. At Tessco, a distributor, he grew a supplier portfolio from $33M to $53M. At NetAlly, a vendor, he covered Anixter/WESCO and two other national distributors, ran their QBRs, and used their POS data to find growth and problems early.`},
     {k: 'certification certifications certified certificate license', a: () =>
       `No certifications are listed on his resume. Email Nick if a specific one matters for your role.`},
     {k: 'salary pay compensation rate rates cost price expect expectation', a: () =>
@@ -74,11 +74,11 @@
     {k: 'fun hobby hobbies personal free time family interests outside', a: () =>
       `This site sticks to work. Ask Nick when you talk to him.`},
     {k: 'how many partners resellers book size accounts managed manage', a: () =>
-      `Nick managed national distributors and over 1,600 smaller reseller partners at NetAlly.`},
+      `At NetAlly Nick covered three national distributors and over 1,600 smaller resellers and MSPs.`},
     {k: 'why should hire strengths stand out different unique', a: () =>
       `He has worked both sides of the channel, as a vendor and as a distributor, and he builds his own data tools instead of waiting for them. His work here shows the pattern: find what's wrong in the numbers, fix it, and leave a tool the team keeps using. ${L('work.html', 'See what he would do for your team')}.`},
     {k: 'how long years experience tenure dates when started', a: () =>
-      `His career runs from Johns Hopkins (contracts, compliance, and IT) to Tessco (vendor management) to NetAlly (channel). The ${L('resume.html', 'resume')} has the full history, and Nick can share dates directly.`},
+      `Johns Hopkins from 2007 to 2023 (contracts, compliance, and IT), Tessco from 2023 to 2025 (vendor management), NetAlly from 2025 to 2026 (channel), and independent consulting since 2026. The ${L('resume.html', 'resume')} has the full history.`},
   ];
   const SYN = {aio: 'ai', ml: 'ai', gpt: 'ai', chatgpt: 'ai', anthropic: 'claude', py: 'python', viz: 'dashboard',
     chart: 'dashboard', charts: 'dashboard', report: 'dashboard', clean: 'clean', cleanup: 'clean', duplicates: 'duplicate',
@@ -104,9 +104,9 @@
     return {score: top, text: `From Nick's resume${where ? ' (' + where + ')' : ''}: ${best.t} ${L('resume.html', 'See the full resume')}.`};
   }
   const ORG = [
-    [/hopkins|jhu|jhh/i, () => `Nick started his career at Johns Hopkins University and Johns Hopkins Hospital in Baltimore. He was a contracts specialist, negotiating 30+ vendor contracts and cutting costs 10%. He was a credentialing and compliance coordinator, credentialing 218 providers during COVID-19. And he was an IT and multimedia specialist, cutting annual technology spend 15%. ${L('resume.html', 'See the full resume')}.`],
-    [/tessco/i, () => `At Tessco Technologies, a distributor of wireless and network infrastructure products, Nick was a strategic planner and vendor manager. He managed a $53M supplier portfolio, grew it by $20M a year, led new product introductions that drove 125% portfolio growth, and cut product launch effort 40%. ${L('resume.html', 'See the full resume')}.`],
-    [/\b(umd|umuc|university of maryland)\b/i, () => `Nick has a bachelor's degree in Environmental Science from University of Maryland University College.`],
+    [/hopkins|jhu|jhh/i, () => `Nick started his career at Johns Hopkins University and Johns Hopkins Hospital in Baltimore. As an IT / Multimedia Specialist he led a new vendor management system project, negotiated 30+ vendor contracts and cut tech spend 15%. As a Compliance Specialist he credentialed 218 providers during COVID-19. As a Contract and Sponsored Project Specialist he negotiated sponsor research agreements, some worth millions. ${L('resume.html', 'See the full resume')}.`],
+    [/tessco/i, () => `At Tessco Technologies, a distributor of wireless and network infrastructure products, Nick was a strategic planner and vendor manager. He grew a supplier portfolio from $33M to $53M in 12 months, with $13M in gross profit, improved a supplier KPI index 30%, and cut product launch effort 40%. ${L('resume.html', 'See the full resume')}.`],
+    [/\b(umd|umuc|university of maryland)\b/i, () => `Nick has a bachelor's degree in Environmental Science from University of Maryland Global Campus (formerly UMUC).`],
   ];
   function answer(q) {
     if (/how long|what year|when did|dates/i.test(q)) return KB.find(e => e.k.startsWith('how long')).a();
